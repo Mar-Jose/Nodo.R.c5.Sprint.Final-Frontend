@@ -17,7 +17,7 @@ export default function AppRoutes({
   authView,
   profileSelectionView,
   createProfileView,
-  authenticatedLayout,
+  applicationShell,
   profiles,
   loadingProfiles,
   profilesError,
@@ -63,7 +63,7 @@ export default function AppRoutes({
         path={ROUTES.catalog}
         element={(
           <ProtectedRoute session={session} needsProfile>
-            {authenticatedLayout}
+            {applicationShell}
           </ProtectedRoute>
         )}
       />
@@ -71,7 +71,7 @@ export default function AppRoutes({
         path={ROUTES.watchlist}
         element={(
           <ProtectedRoute session={session} needsProfile>
-            {authenticatedLayout}
+            {applicationShell}
           </ProtectedRoute>
         )}
       />
@@ -79,7 +79,7 @@ export default function AppRoutes({
         path={ROUTES['manage-profiles']}
         element={(
           <ProtectedRoute session={session} needsProfile adultOnly>
-            {authenticatedLayout}
+            {applicationShell}
           </ProtectedRoute>
         )}
       />

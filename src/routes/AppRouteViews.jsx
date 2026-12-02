@@ -8,7 +8,7 @@ export default function AppRouteViews({
   app,
   auth,
   profiles,
-  authenticatedLayout,
+  applicationShell,
 }) {
   return (
     <AppRoutes
@@ -45,7 +45,7 @@ export default function AppRouteViews({
           onSubmit={profiles.bootstrap}
         />
       )}
-      authenticatedLayout={authenticatedLayout}
+      applicationShell={applicationShell}
       profiles={profiles.items}
       loadingProfiles={profiles.loading}
       profilesError={profiles.error}
