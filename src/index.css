@@ -279,6 +279,13 @@ select:focus-visible {
   line-height: 1.7;
 }
 
+.banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
 .banner-link {
   display: inline-flex;
   align-items: center;

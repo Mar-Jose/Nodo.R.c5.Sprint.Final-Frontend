@@ -165,7 +165,7 @@ export default function useAppController() {
   }
 
   const goToCatalog = () => {
-    catalog.startLoading()
+    catalog.loadCatalog(0)
     setError('')
     navigateTo('catalog')
   }

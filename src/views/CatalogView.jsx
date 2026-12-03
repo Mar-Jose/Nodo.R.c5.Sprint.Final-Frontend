@@ -1,14 +1,19 @@
 import SeriesCatalog from '../components/catalog/SeriesCatalog.jsx'
 
-export default function CatalogView({ profileName, ...catalogProps }) {
+export default function CatalogView({ profileName, onShowAllCatalog, ...catalogProps }) {
   return (
     <>
       <section className="welcome-banner">
         <div className="banner-copy">
-          <p className="eyebrow">HECHO PARA {profileName?.toUpperCase()}</p>
-          <h1>Tu próxima historia<br />empieza aquí.</h1>
+          <p className="eyebrow">Bienvenida {profileName?.toUpperCase()}</p>
+          <h1>Las mejores series<br />están aquí.</h1>
           <p>Explora series, encuentra algo nuevo y guárdalo para después.</p>
-          <a className="banner-link" href="#catalog">Explorar catálogo <span aria-hidden="true">↓</span></a>
+          <div className="banner-actions">
+            <a className="banner-link" href="#catalog">Explorar catálogo <span aria-hidden="true">↓</span></a>
+            <button type="button" className="primary-button" onClick={onShowAllCatalog}>
+              Ver todo el catálogo
+            </button>
+          </div>
         </div>
         <div className="banner-art" aria-hidden="true">
           <span className="art-orbit orbit-one" />

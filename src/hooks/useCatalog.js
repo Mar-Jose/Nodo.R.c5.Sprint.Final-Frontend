@@ -8,6 +8,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
   const [searchYear, setSearchYear] = useState('')
   const [page, setPage] = useState(0)
   const [details, setDetails] = useState(null)
+  const [reloadKey, setReloadKey] = useState(0)
 
   useEffect(() => {
     if (screen !== 'catalog' || !profileToken) return undefined
@@ -23,7 +24,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
         if (active) setLoading(false)
       })
     return () => { active = false }
-  }, [screen, profileToken, page, setError])
+  }, [screen, profileToken, page, reloadKey, setError])
 
   const handleSearch = async ({ searchText: searchQuery, searchYear: year }) => {
     if (!searchQuery.trim()) {
@@ -52,6 +53,15 @@ export default function useCatalog({ profileToken, screen, setError }) {
     setSearchYear('')
     setLoading(true)
     setPage(nextPage)
+  }
+
+  const loadAllCatalog = () => {
+    setSearchText('')
+    setSearchYear('')
+    setPage(0)
+    setLoading(true)
+    setError('')
+    setReloadKey((key) => key + 1)
   }
 
   const openDetails = async (id) => {
@@ -90,6 +100,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
     details,
     handleSearch,
     loadCatalog,
+    loadAllCatalog,
     openDetails,
     closeDetails,
     resetForProfile,

@@ -124,6 +124,7 @@ export default function AppShell({
             onChangePage={catalog.loadCatalog}
             onOpenDetails={catalog.openDetails}
             onRetryWatchlist={watchlist.retry}
+            onShowAllCatalog={catalog.loadAllCatalog}
             onSearch={catalog.handleSearch}
             onSearchTextChange={catalog.setSearchText}
             onSearchYearChange={catalog.setSearchYear}
@@ -150,7 +151,7 @@ export default function AppShell({
           <WatchlistView
             error={error}
             loading={watchlist.loading}
-            onBrowseCatalog={() => navigateTo('catalog')}
+            onBrowseCatalog={onNavigateCatalog}
             onDetails={catalog.openDetails}
             onRetry={watchlist.retry}
             onToggle={watchlist.toggle}
