@@ -6,6 +6,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
   const [loading, setLoading] = useState(Boolean(profileToken))
   const [searchText, setSearchText] = useState('')
   const [searchYear, setSearchYear] = useState('')
+  const [selectedGenre, setSelectedGenre] = useState('')
   const [page, setPage] = useState(0)
   const [details, setDetails] = useState(null)
   const [reloadKey, setReloadKey] = useState(0)
@@ -51,6 +52,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
   const loadCatalog = (nextPage) => {
     setSearchText('')
     setSearchYear('')
+    setSelectedGenre('')
     setLoading(true)
     setPage(nextPage)
   }
@@ -58,6 +60,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
   const loadAllCatalog = () => {
     setSearchText('')
     setSearchYear('')
+    setSelectedGenre('')
     setPage(0)
     setLoading(true)
     setError('')
@@ -82,6 +85,7 @@ export default function useCatalog({ profileToken, screen, setError }) {
     setPage(0)
     setSearchText('')
     setSearchYear('')
+    setSelectedGenre('')
     setLoading(true)
     setError('')
   }
@@ -96,6 +100,8 @@ export default function useCatalog({ profileToken, screen, setError }) {
     setSearchText,
     searchYear,
     setSearchYear,
+    selectedGenre,
+    setSelectedGenre,
     page,
     details,
     handleSearch,

@@ -128,6 +128,8 @@ export default function AppShell({
             onSearch={catalog.handleSearch}
             onSearchTextChange={catalog.setSearchText}
             onSearchYearChange={catalog.setSearchYear}
+            selectedGenre={catalog.selectedGenre}
+            setSelectedGenre={catalog.setSelectedGenre}
             onToggleWatchlist={watchlist.toggle}
             page={catalog.page}
             searchText={catalog.searchText}

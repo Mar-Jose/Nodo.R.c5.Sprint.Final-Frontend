@@ -396,6 +396,57 @@ select:focus-visible {
   gap: 8px;
 }
 
+.section-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.genre-filter {
+  position: relative;
+}
+
+.genre-filter-toggle {
+  white-space: nowrap;
+}
+
+.genre-filter-menu {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 8px);
+  right: 0;
+  display: flex;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 32px));
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.genre-filter-menu[hidden] {
+  display: none;
+}
+
+.genre-filter-option {
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface-soft);
+  color: var(--text-subtle);
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.genre-filter-option.selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
 .search-field {
   display: flex;
   width: 100%;
@@ -1380,6 +1431,12 @@ select:focus-visible {
 
   .search-form {
     width: 100%;
+  }
+
+  .section-controls {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .search-field {
