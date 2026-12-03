@@ -5,9 +5,9 @@ export default function CatalogView({ profileName, onShowAllCatalog, ...catalogP
     <>
       <section className="welcome-banner">
         <div className="banner-copy">
-          <p className="eyebrow">Bienvenida {profileName?.toUpperCase()}</p>
+          <p className="eyebrow welcome-eyebrow">Bienvenida {profileName?.toUpperCase()}</p>
           <h1>Las mejores series<br />están aquí.</h1>
-          <p>Explora series, encuentra algo nuevo y guárdalo para después.</p>
+          <p>Explora series, encuentra algo nuevo y guárdalo para ver después.</p>
           <div className="banner-actions">
             <a className="banner-link" href="#catalog">Explorar catálogo <span aria-hidden="true">↓</span></a>
             <button type="button" className="primary-button" onClick={onShowAllCatalog}>

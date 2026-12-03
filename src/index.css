@@ -261,6 +261,10 @@ select:focus-visible {
   letter-spacing: 2px;
 }
 
+.welcome-eyebrow {
+  font-size: 14px;
+}
+
 .banner-copy h1,
 .profile-content h1,
 .auth-card h1 {
