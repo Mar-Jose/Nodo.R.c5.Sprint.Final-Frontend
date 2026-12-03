@@ -114,7 +114,7 @@ export default function ProfileManagementView({
           <p className="muted">Crea, edita o elimina perfiles de esta cuenta.</p>
         </div>
         <button className="secondary-button" type="button" onClick={onBack}>
-          Volver a descubrir
+          Volver al inicio
         </button>
       </header>
 

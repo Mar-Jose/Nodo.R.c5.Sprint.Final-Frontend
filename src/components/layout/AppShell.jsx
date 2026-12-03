@@ -83,7 +83,7 @@ export default function AppShell({
             className={screen === 'catalog' ? 'active' : ''}
             onClick={onNavigateCatalog}
           >
-            Descubrir
+            Inicio
           </button>
           <button
             type="button"
